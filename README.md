@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="static/notify-logo.png" alt="notify" width="200px">
+  <img src="Static/notify-logo.png" alt="notify" width="200px">
   <br>
 </h1>
 
@@ -28,7 +28,7 @@
 Notify is a Go-based assistance package that enables you to stream the output of several tools (or read from a file) and publish it to a variety of supported platforms.
 
 <h1 align="left">
-  <img src="static/notify-httpx.png" alt="notify-httpx" width="700px">
+  <img src="Static/notify-httpx.png" alt="notify-httpx" width="700px">
   <br>
 </h1>
 
